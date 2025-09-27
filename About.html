@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT - SHEFFA ONLINE CLASS</title>
+    <link rel="stylesheet" href="Style.css">
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        header {
+            background: darkgreen;
+            color: white;
+            padding: 20px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .menu-bar {
+            background: #024950;
+        }
+
+        .menu-bar ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu-bar ul li {
+            position: relative;
+        }
+
+        .menu-bar ul li a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .menu-bar ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 8px;
+            width: 0%;
+            height: 2px;
+            background: #ffcc00;
+            transition: width 0.3s ease;
+        }
+
+        .menu-bar ul li:hover a::after {
+            width: 100%;
+        }
+
+        .menu-bar ul li:hover a {
+            background: #036666;
+            border-radius: 5px;
+        }
+
+        /* Active Nav */
+        .menu-bar ul li.active a {
+            background: #036666;
+            color: #ffffff;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* About Box */
+        .about-box {
+            width: 90%;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            box-shadow: 10px 10px 20px #b8b8b8, -10px -10px 20px #ffffff;
+            text-align: center;
+        }
+
+        .about-box h1 {
+            color: #31344b;
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .about-box p {
+            color: #31344b;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .about-box .mission {
+            font-weight: bold;
+            color: #024950;
+            margin-top: 20px;
+        }
+
+        .about-box .btn {
+            width: auto;
+            margin-top: 20px;
+            display: inline-block;
+            padding: 12px 25px;
+            background: #e0e5ec;
+            border-radius: 15px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #31344b;
+            cursor: pointer;
+            box-shadow: 5px 5px 10px #b8b9be, -5px -5px 10px #ffffff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .about-box .btn:hover {
+            box-shadow: inset 5px 5px 10px #b8b9be, inset -5px -5px 10px #ffffff;
+        }
+
+        @media (max-width: 480px) {
+            .about-box {
+                padding: 25px 20px;
+            }
+
+            .about-box h1 {
+                font-size: 26px;
+            }
+
+            .about-box p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="site-title">SHEFFA ONLINE CLASS</h1>
+        </div>
+    </header>
+
+    <nav class="menu-bar" id="primary-navigation" aria-label="Main navigation">
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-home"></i> HOME</a></li>
+            <li class="has-submenu">
+                <a href="#"><i class="fa fa-users"></i> LOGIN <i class="fa fa-caret-down"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="Login.html">JSS1</a></li>
+                    <li><a href="Login.html">JSS2</a></li>
+                    <li><a href="Login.html">JSS3</a></li>
+                </ul>
+            </li>
+            <li class="active"><a href="About.html"><i class="fa fa-user"></i> ABOUT</a></li>
+            <li><a href="Service.html"><i class="fa fa-clone"></i> SERVICE</a></li>
+        </ul>
+    </nav>
+
+    <div class="about-box">
+        <h1>About Us</h1>
+        <p>
+            Welcome to <strong><mark>SHEFFA Online Class</mark></strong>, your trusted platform for digital learning.
+            Our goal is to make education accessible, interactive, and engaging for all students.
+            Whether you’re preparing for exams, exploring new subjects, or strengthening your skills,
+            we provide the resources and support you need to succeed.
+            <hr>
+        </p>
+        <p class="mission">
+            Our Mission: To inspire learning, empower students, and shape a brighter future through technology-driven
+            education.
+        </p>
+        <a href="index.html" class="btn">Back</a>
+    </div>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> SHEFFA ONLINE CLASS — All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
